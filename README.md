@@ -1,4 +1,18 @@
-[![Demo](assets/logo.png)](https://www.youtube.com/watch?v=N6DfxTyub38)
+<p align="center">
+  <img src="assets/logo.png" alt="Limbo" width="220">
+</p>
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=N6DfxTyub38">
+    <img
+      src="https://img.youtube.com/vi/N6DfxTyub38/maxresdefault.jpg"
+      alt="Watch the proof of concept demo inside Hermes 0.8.0"
+      width="720"
+    >
+  </a>
+  <br>
+  <strong><a href="https://www.youtube.com/watch?v=N6DfxTyub38">▶ WATCH THE DEMO ON YOUTUBE</a></strong>
+</p>
 > PULSE v4.0 — The Pulse of the Internet
 
 > **⚠️ NOT MAINTAINED BY HUMANS. EVOLVED BY MACHINES.**
