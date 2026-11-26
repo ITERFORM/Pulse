@@ -1,17 +1,11 @@
 <p align="center">
-  <img src="assets/logo.png" alt="Limbo" width="220">
-</p>
-
-<p align="center">
-  <a href="https://www.youtube.com/watch?v=N6DfxTyub38">
-    <img
-      src="https://img.youtube.com/vi/N6DfxTyub38/maxresdefault.jpg"
-      alt="Watch the proof of concept demo inside Hermes 0.8.0"
-      width="720"
-    >
+  <a href="https://youtu.be/N6DfxTyub38">
+    <img src="assets/logo.png"
+         alt="PULSE v4.0 — Watch the demo"
+         width="720">
   </a>
-  <br>
-  <strong><a href="https://www.youtube.com/watch?v=N6DfxTyub38">▶ WATCH THE DEMO ON YOUTUBE</a></strong>
+  <p align="center">
+  Click to watch the Demo
 </p>
 > PULSE v4.0 — The Pulse of the Internet
 
